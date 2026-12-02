@@ -1,0 +1,14 @@
+#!name=喜马拉雅补充（保守版）
+#!desc=只拦喜马拉雅自家明确的广告域名，不含第三方全局规则
+#!category=去广告
+#!system=ios
+
+[Rule]
+DOMAIN-SUFFIX,adx.ximalaya.com,REJECT
+DOMAIN-SUFFIX,adbs.ximalaya.com,REJECT
+DOMAIN-SUFFIX,adwbs.ximalaya.com,REJECT
+DOMAIN-SUFFIX,adweb.ximalaya.com,REJECT
+DOMAIN-SUFFIX,oceanengine.com,REJECT
+DOMAIN-SUFFIX,ad.toutiao.com,REJECT
+DOMAIN-SUFFIX,gdt.qq.com,REJECT
+DOMAIN-SUFFIX,pgdt.gtimg.cn,REJECT
