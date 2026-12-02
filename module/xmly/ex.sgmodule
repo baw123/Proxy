@@ -1,5 +1,5 @@
 #!name=喜马拉雅补充（保守版）
-#!desc=只拦喜马拉雅自家明确的广告域名，不含第三方全局规则
+#!desc=只拦喜马拉雅自家广告域名 + 少量纯广告平台兜底
 #!category=去广告
 #!system=ios
 
@@ -8,7 +8,12 @@ DOMAIN-SUFFIX,adx.ximalaya.com,REJECT
 DOMAIN-SUFFIX,adbs.ximalaya.com,REJECT
 DOMAIN-SUFFIX,adwbs.ximalaya.com,REJECT
 DOMAIN-SUFFIX,adweb.ximalaya.com,REJECT
+
+# 第三方广告平台兜底（全局生效，只拦纯广告域名）
 DOMAIN-SUFFIX,oceanengine.com,REJECT
 DOMAIN-SUFFIX,ad.toutiao.com,REJECT
+DOMAIN-SUFFIX,pangolin16.sgsnssdk.com,REJECT
 DOMAIN-SUFFIX,gdt.qq.com,REJECT
 DOMAIN-SUFFIX,pgdt.gtimg.cn,REJECT
+DOMAIN-SUFFIX,sigmob.com,REJECT
+DOMAIN-SUFFIX,toponad.com,REJECT
