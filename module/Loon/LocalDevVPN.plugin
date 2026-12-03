@@ -1,6 +1,6 @@
 #!name = LocalDevVPN
 #!desc = 用 Loon 的 TUN 接管 10.7.0.1 并回环到本机，替代 LocalDevVPN（SideStore / StikDebug 等）。需 Loon Build 1007+，使用时请关闭 LocalDevVPN 本体
-#!icon = https://img.utdstc.com/icon/fbe/5b7/fbe5b7bc7d38a1b8879c085f3b7b95ad9f17290709f2543f3c9ebfd51255e3cd:200
+#!icon = https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f9/0c/c0/f90cc0a7-6cf8-902c-11ce-5e5fa4ea2731/AppIcon-0-1x_U007epad-0-1-85-220-0.png/120x120bb.jpg
 #!system = iOS
 
 [General]
