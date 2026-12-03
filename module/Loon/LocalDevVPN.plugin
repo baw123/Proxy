@@ -1,0 +1,9 @@
+#!name = LocalDevVPN
+#!desc = 用 Loon 的 TUN 接管 10.7.0.1 并回环到本机，替代 LocalDevVPN（SideStore / StikDebug 等）。需 Loon Build 1007+，使用时请关闭 LocalDevVPN 本体
+#!system = iOS
+
+[General]
+include-tun = 10.7.0.1/32
+
+[IP Rewrite]
+10.7.0.1 = reflect
