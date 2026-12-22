@@ -1,0 +1,31 @@
+# DeepSeek / Kimi / 豆包 / 扣子 / Trae
+DOMAIN-SUFFIX,deepseek.com
+DOMAIN-SUFFIX,kimi.com
+DOMAIN-SUFFIX,moonshot.cn
+DOMAIN-SUFFIX,doubao.com
+DOMAIN-SUFFIX,volces.com
+DOMAIN-SUFFIX,volcengine.com
+DOMAIN-SUFFIX,coze.cn
+DOMAIN-SUFFIX,trae.cn
+# 通义 / 百炼 / 魔搭（aliyuncs.com 全站会含海外区域，所以只收 dashscope）
+DOMAIN-SUFFIX,qianwen.com
+DOMAIN-SUFFIX,qianwenaiapi.com
+DOMAIN-SUFFIX,tongyi.com
+DOMAIN-SUFFIX,dashscope.aliyuncs.com
+DOMAIN-SUFFIX,modelscope.cn
+# 智谱 / MiniMax / 阶跃 / 百川 / 零一
+DOMAIN-SUFFIX,bigmodel.cn
+DOMAIN-SUFFIX,zhipuai.cn
+DOMAIN-SUFFIX,chatglm.cn
+DOMAIN-SUFFIX,minimaxi.com
+DOMAIN-SUFFIX,hailuoai.com
+DOMAIN-SUFFIX,stepfun.com
+DOMAIN-SUFFIX,baichuan-ai.com
+DOMAIN-SUFFIX,lingyiwanwu.com
+# 腾讯 / 百度 / 讯飞 / 商汤 / 硅基流动
+DOMAIN-SUFFIX,hunyuan.tencent.com
+DOMAIN-SUFFIX,yuanbao.tencent.com
+DOMAIN-SUFFIX,baidubce.com
+DOMAIN-SUFFIX,xfyun.cn
+DOMAIN-SUFFIX,sensenova.cn
+DOMAIN-SUFFIX,siliconflow.cn
