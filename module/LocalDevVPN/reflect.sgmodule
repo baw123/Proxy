@@ -1,0 +1,12 @@
+#!name=Tailscale Loopback Reflect
+#!desc=将 10.7.0.1 经 tailnet 中的 Linux 主机反射回本机（Surge iOS 6.2.0+），替代 LocalDevVPN
+#!system=ios
+#!arguments=policy:my-tailscale
+#!arguments-desc=policy: [Proxy] 里 tailscale 策略的名称
+
+[General]
+ipv6-vif = disabled
+tun-included-routes = %INSERT% 10.7.0.1/32
+
+[Rule]
+IP-CIDR,10.7.0.1/32,{{{policy}}},no-resolve
