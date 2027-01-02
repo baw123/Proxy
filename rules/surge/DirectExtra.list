@@ -1,0 +1,28 @@
+# NAME: DirectExtra
+# DESC: 国内直连补漏 —— skk domestic.conf 未收录的国内服务
+# AUTHOR: Tom
+# UPDATED: 2027-01-02
+# COUNT: 19
+# 注意：本文件不含策略，策略由 profile 的 RULE-SET 行指定；请放在 CDN/global 代理段之前
+
+# 微信支付 / 小程序（其余微信域名已由 domestic.conf 覆盖）
+DOMAIN-SUFFIX,wechatpay.cn
+DOMAIN-SUFFIX,wechatpay.com
+DOMAIN-SUFFIX,tenpay.com
+DOMAIN-SUFFIX,servicewechat.com
+DOMAIN-SUFFIX,wxgateway.com
+
+# 月度流量实证（12 月约 490MB 国内流量误走代理）
+DOMAIN-SUFFIX,tliveapp.com
+DOMAIN-SUFFIX,tlivemcdn.com
+DOMAIN-SUFFIX,taptap.com
+DOMAIN-SUFFIX,ifanr.com
+DOMAIN-SUFFIX,qweather.com
+DOMAIN-SUFFIX,zuoyebang.cc
+DOMAIN-SUFFIX,lvcchong.cn
+DOMAIN-SUFFIX,jbzj.com
+DOMAIN-SUFFIX,xinqiucc.com
+DOMAIN-SUFFIX,bankcomm.com
+DOMAIN-SUFFIX,bankofchina.com
+DOMAIN-SUFFIX,getui.net
+DOMAIN-SUFFIX,gepush.com
