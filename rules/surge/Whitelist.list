@@ -1,0 +1,5 @@
+# NAME: Whitelist
+# DESC: 防误杀白名单 —— 必须放在广告 REJECT 规则之前
+# AUTHOR: Tom
+# UPDATED: 2027-01-02
+DOMAIN-SUFFIX,wxs.qq.com
